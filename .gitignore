@@ -1,0 +1,38 @@
+# Archivos del Sistema y Logs
+*.log
+.DS_Store
+Thumbs.db
+
+# Configuración y Entorno (.env)
+.env
+.env.backup
+.env.production
+/auth.json
+Homestead.json
+Homestead.yaml
+
+# Dependencias de software
+/node_modules
+/vendor
+
+# IDEs y Editores de Código
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.zed
+/.vscode
+.phpactor.json
+_ide_helper.php
+
+# Cache y Tests (PHP/PHPUnit)
+.phpunit.result.cache
+/.phpunit.cache
+
+# Archivos específicos de Laravel / Frameworks
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
